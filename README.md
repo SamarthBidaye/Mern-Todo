@@ -58,13 +58,7 @@ A full-stack To-Do application built using React for the frontend and a Node.js/
 - `GET /list` - Get list of all todo tasks
 - `DELETE /listdelete/:id` - Delete a todo task by ID
 
-## Contributing
 
-Feel free to open issues or submit pull requests for improvements and features!
-
-## License
-
-This project is licensed under the MIT License.
 
 ---
 
